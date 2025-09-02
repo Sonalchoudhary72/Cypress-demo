@@ -1,0 +1,15 @@
+
+{
+  "name": "starter-cypress-project",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cypress run",
+    "posttest": "mochawesome-merge cypress/reports/*.json > mochawesome.json && marge mochawesome.json -f report -o cypress/reports/html"
+  },
+  "devDependencies": {
+    "cypress": "^12.0.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.2.0",
+    "mochawesome-report-generator": "^5.2.0"
+  }
+}
